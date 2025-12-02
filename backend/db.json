@@ -1,0 +1,319 @@
+{
+  "quizzes": [
+    {
+      "id": 1,
+      "title": "History",
+      "slug": "history",
+      "description": "Test your knowledge of important events and people from the past.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "In which year did World War II end?",
+          "options": ["1942", "1945", "1939", "1950"],
+          "correctOptionIndex": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": 2,
+          "question": "Who was the first President of the United States?",
+          "options": ["George Washington", "Thomas Jefferson", "Abraham Lincoln", "John Adams"],
+          "correctOptionIndex": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "Which ancient civilization built the pyramids at Giza?",
+          "options": ["The Romans", "The Greeks", "The Egyptians", "The Persians"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "question": "Who was known as the 'Maid of Orléans'?",
+          "options": ["Cleopatra", "Joan of Arc", "Marie Antoinette", "Elizabeth I"],
+          "correctOptionIndex": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": 5,
+          "question": "The Cold War was primarily between which two superpowers?",
+          "options": ["USA and Germany", "USA and Soviet Union", "UK and Soviet Union", "France and Germany"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "question": "Which empire was ruled by Genghis Khan?",
+          "options": ["The Ottoman Empire", "The Roman Empire", "The Mongol Empire", "The Byzantine Empire"],
+          "correctOptionIndex": 2,
+          "difficulty": "medium"
+        },
+        {
+          "id": 7,
+          "question": "What wall, built in 1961, became a symbol of the Cold War?",
+          "options": ["The Great Wall of China", "The Berlin Wall", "Hadrian's Wall", "The Iron Curtain"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "question": "Who was the famous civil rights leader who delivered the 'I Have a Dream' speech?",
+          "options": ["Malcolm X", "Nelson Mandela", "Martin Luther King Jr.", "Rosa Parks"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 9,
+          "question": "Which ship famously sank on its maiden voyage in 1912?",
+          "options": ["Lusitania", "Titanic", "Queen Mary", "Bismarck"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 10,
+          "question": "Which war was triggered by Germany's invasion of Poland?",
+          "options": ["World War I", "World War II", "The Franco-Prussian War", "The Napoleonic Wars"],
+          "correctOptionIndex": 1,
+          "difficulty": "medium"
+        }
+      ]
+    },
+
+    {
+      "id": 2,
+      "title": "Geography",
+      "slug": "geography",
+      "description": "Countries, capitals, and physical geography.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the capital city of Australia?",
+          "options": ["Sydney", "Melbourne", "Canberra", "Brisbane"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 2,
+          "question": "Which is the largest ocean on Earth?",
+          "options": ["Atlantic Ocean", "Indian Ocean", "Pacific Ocean", "Arctic Ocean"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "Mount Everest is located on the border of Nepal and which region?",
+          "options": ["India", "China (Tibet)", "Bhutan", "Pakistan"],
+          "correctOptionIndex": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "question": "Which river flows through the city of Paris?",
+          "options": ["Danube", "Rhine", "Seine", "Thames"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "question": "Which country has the largest population in the world?",
+          "options": ["India", "USA", "China", "Indonesia"],
+          "correctOptionIndex": 0,
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "question": "Which desert is the largest hot desert in the world?",
+          "options": ["Gobi Desert", "Kalahari Desert", "Sahara Desert", "Arabian Desert"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "question": "Which country is both in Europe and Asia?",
+          "options": ["Spain", "Turkey", "Morocco", "Mexico"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "question": "Which South American country is landlocked?",
+          "options": ["Chile", "Brazil", "Peru", "Bolivia"],
+          "correctOptionIndex": 3,
+          "difficulty": "medium"
+        },
+        {
+          "id": 9,
+          "question": "What is the longest river in South America?",
+          "options": ["Amazon River", "Paraná River", "Orinoco River", "Magdalena River"],
+          "correctOptionIndex": 0,
+          "difficulty": "medium"
+        },
+        {
+          "id": 10,
+          "question": "Which city is famous for its canals and is sometimes called the 'City of Canals'?",
+          "options": ["Venice", "Amsterdam", "Bruges", "Copenhagen"],
+          "correctOptionIndex": 0,
+          "difficulty": "easy"
+        }
+      ]
+    },
+
+    {
+      "id": 3,
+      "title": "General Knowledge",
+      "slug": "general-knowledge",
+      "description": "A mix of random facts from various topics.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "Which company created the video game character Mario?",
+          "options": ["Sony", "Nintendo", "Sega", "Microsoft"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 2,
+          "question": "How many continents are generally recognized on Earth?",
+          "options": ["5", "6", "7", "8"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "Which planet is known as the Red Planet?",
+          "options": ["Earth", "Mars", "Jupiter", "Venus"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 4,
+          "question": "What is the main ingredient in guacamole?",
+          "options": ["Tomato", "Avocado", "Cucumber", "Potato"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "question": "Which instrument has 88 keys?",
+          "options": ["Guitar", "Violin", "Piano", "Flute"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 6,
+          "question": "Which sport is known as 'the beautiful game'?",
+          "options": ["Basketball", "Tennis", "Football (Soccer)", "Rugby"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "question": "Which famous artist painted the 'Mona Lisa'?",
+          "options": ["Van Gogh", "Picasso", "Da Vinci", "Monet"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "question": "What is the tallest animal in the world?",
+          "options": ["Elephant", "Giraffe", "Polar bear", "Kangaroo"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 9,
+          "question": "Which board game involves buying and trading properties?",
+          "options": ["Scrabble", "Chess", "Monopoly", "Checkers"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 10,
+          "question": "What is the hardest natural substance on Earth?",
+          "options": ["Gold", "Iron", "Diamond", "Quartz"],
+          "correctOptionIndex": 2,
+          "difficulty": "medium"
+        }
+      ]
+    },
+
+    {
+      "id": 4,
+      "title": "Science",
+      "slug": "science",
+      "description": "Basic science, discoveries, and inventions.",
+      "questions": [
+        {
+          "id": 1,
+          "question": "What is the chemical symbol for water?",
+          "options": ["O2", "H2O", "CO2", "HO"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 2,
+          "question": "Which planet in our solar system is known as the Red Planet?",
+          "options": ["Mars", "Jupiter", "Venus", "Mercury"],
+          "correctOptionIndex": 0,
+          "difficulty": "easy"
+        },
+        {
+          "id": 3,
+          "question": "Who proposed the theory of general relativity?",
+          "options": ["Isaac Newton", "Nikola Tesla", "Albert Einstein", "Galileo"],
+          "correctOptionIndex": 2,
+          "difficulty": "medium"
+        },
+        {
+          "id": 4,
+          "question": "What gas do plants absorb for photosynthesis?",
+          "options": ["Oxygen", "Nitrogen", "Carbon dioxide", "Hydrogen"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 5,
+          "question": "What part of the cell contains DNA?",
+          "options": ["Cytoplasm", "Nucleus", "Cell membrane", "Ribosome"],
+          "correctOptionIndex": 1,
+          "difficulty": "medium"
+        },
+        {
+          "id": 6,
+          "question": "What is the force that pulls objects toward the Earth?",
+          "options": ["Magnetism", "Friction", "Gravity", "Electricity"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 7,
+          "question": "Which scientist is famous for the three laws of motion?",
+          "options": ["Albert Einstein", "Isaac Newton", "Niels Bohr", "Marie Curie"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        },
+        {
+          "id": 8,
+          "question": "What is the center of an atom called?",
+          "options": ["Electron", "Proton", "Nucleus", "Neutron"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 9,
+          "question": "Which organ is responsible for pumping blood?",
+          "options": ["Lungs", "Brain", "Heart", "Liver"],
+          "correctOptionIndex": 2,
+          "difficulty": "easy"
+        },
+        {
+          "id": 10,
+          "question": "What do we call a change of state from liquid to gas?",
+          "options": ["Condensation", "Evaporation", "Freezing", "Sublimation"],
+          "correctOptionIndex": 1,
+          "difficulty": "easy"
+        }
+      ]
+    }
+  ]
+}
